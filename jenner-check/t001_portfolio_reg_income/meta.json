@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_portfolio_reg_income",
+  "source_file": "MIS445-portfolio-1.sas",
+  "source_blob_sha": "328e290b7eae1949800ddd7b909e31e151b619d1",
+  "source_commit": "0bd87ae48fd1c70b8a40de50443d21416c8a956e",
+  "notes": "PROC REG of income on address and gender, script unmodified; WORK.IMPORT (normally imported from the xlsx) rebuilt in autoexec from the first 30 rows of MIS445TelcoExtraCSU-Global.xlsx."
+}
